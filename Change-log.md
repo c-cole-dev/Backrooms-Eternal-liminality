@@ -17,6 +17,8 @@ Backrooms-Eternal-liminality version: prototype 1 26/11/2026: 23:16
 
 - sensitivity slider very sensitive
 
+--fixed short term--
+
 - sensitivity starts either high or low 
 
 - sanity doesn’t drain correctly
